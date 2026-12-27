@@ -2,7 +2,7 @@
 
 AI Governance Curriculum · Level 35 · [learning](https://github.com/ai-governance-curriculum/ai-evaluation-engineer-learning) · [solutions](https://github.com/ai-governance-curriculum/ai-evaluation-engineer-solutions)
 
-_Generated 2026-11-03 by `aicg org completeness`._
+_Generated 2026-12-27 by `aicg org completeness`._
 
 **Overall: 50%**
 
@@ -15,9 +15,9 @@ _Generated 2026-11-03 by `aicg org completeness`._
 
 | Module | Status | Words | Chapters | Exercises | Quiz | Solutions |
 |---|---|---|---|---|---|---|
-| `mod-101-release-assurance-position` | ✅ Complete | 17,903 | 6 | 5 | — | 0/5 |
-| `mod-102-assurance-case-engineering` | ✅ Complete | 20,680 | 6 | 5 | — | 0/5 |
-| `mod-103-release-gate-architecture` | ✅ Complete | 24,011 | 6 | 5 | — | 0/5 |
+| `mod-101-release-assurance-position` | ✅ Complete | 23,270 | 6 | 5 | — | 0/5 |
+| `mod-102-assurance-case-engineering` | ✅ Complete | 28,536 | 6 | 5 | — | 0/5 |
+| `mod-103-release-gate-architecture` | ✅ Complete | 33,035 | 6 | 5 | — | 0/5 |
 | `mod-104-evaluation-evidence-pipeline` | ✅ Complete | 30,138 | 6 | 5 | — | 0/5 |
 | `mod-105-cards-for-external-audiences` | ✅ Complete | 29,095 | 7 | 5 | — | 0/5 |
 | `mod-106-cross-jurisdictional-obligation-mapping` | ✅ Complete | 39,683 | 8 | 6 | — | 0/6 |
