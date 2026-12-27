@@ -1,5 +1,7 @@
 # Labs for mod-103-release-gate-architecture (Release-Gate Architecture for AI Products and Platforms)
 
-Planned labs:
+Guided, hands-on practice. The labs are smaller and more prescriptive than `exercises/` — each one has numbered steps, expected output, and a short checkpoint. They drill atomic skills from the module's chapters that the larger exercises (`exercise-01` design, `exercise-02` rubric, `exercise-03` consumer contracts, `exercise-04` runbook, `exercise-05` dashboard slice) later assemble end-to-end.
 
-- `lab-01` — lab-01
+- [`lab-01-hard-vs-soft-classification-drill.md`](lab-01-hard-vs-soft-classification-drill.md) — 30 min. Classify six pre-written candidate criteria as hard or soft with the one-line justification chapter `01` requires, flag the soft-collapse and post-hoc-rationalisation trap rows, and apply the repair chapter `01` prescribes. Chapter `01`; touches chapter `05` on non-exceptionable criteria.
+- [`lab-02-rubric-row-cross-map-drill.md`](lab-02-rubric-row-cross-map-drill.md) — 45 min. Pin chapter `02`'s worked `GATE-FA-01` row verbatim, author a `GATE-ROB-01` row in the Robustness dimension against the same system, and run the chapter-`02` failure-mode self-audit (sub-category identifier vs topic, 25059-addition vs 25010-inheritance, sector-rule column, contested-row split) plus a chapter-`03` clause-8.3 / 9.1 cross-check. Chapter `02`; touches chapter `03`.
+- [`lab-03-trigger-to-dashboard-wiring-check.md`](lab-03-trigger-to-dashboard-wiring-check.md) — 30 min. Cross-map chapter `05`'s seven rollback-trigger classes to chapter `06`'s five dashboard lanes (forward + reverse map), then stress-test the wiring with three silent-failure scenarios (ML-BOM observer, drift-detector schema change, regulator-notice inbox) whose expected behaviour is a visible dashboard colour change rather than defaulted-green. Chapters `05` and `06`.
