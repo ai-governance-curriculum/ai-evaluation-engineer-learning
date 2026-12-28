@@ -1,5 +1,7 @@
 # Labs for mod-104-evaluation-evidence-pipeline (Evaluation Evidence Pipeline: Immutable Logs, Lineage, and Reproducibility Bundles)
 
-Planned labs:
+Short, guided practice drills that exercise the atomic skills the chapters teach. Labs do not overlap with the module's exercises; the exercises build full, working artefacts, while the labs drill a single atomic discipline on a pinned, chapter-sourced scenario.
 
-- `lab-01` — lab-01
+- [`lab-01-lineage-tuple-classification-drill.md`](lab-01-lineage-tuple-classification-drill.md) — Classify seven candidate eval-record `lineage` blocks (well-formed vs. honest-with-null vs. dishonest-placeholder vs. mis-canonicalised vs. mis-routed) and write the one-line disposition chapters `01` and `02` require. Drills the `null`-with-`missing_reason`, canonicalisation-version, and producer-identity rules. ~40 minutes.
+- [`lab-02-reproduction-contract-section-drill.md`](lab-02-reproduction-contract-section-drill.md) — Author each of the six chapter `03` reproduction-contract sections (determinism assumptions, exact-match artefacts, documented variance, statistical bands, divergence response, legal terms) against a pinned small-eval scenario. Drills the "contract before reproducer" discipline. ~45 minutes.
+- [`lab-03-signed-bundle-verifier-walk-drill.md`](lab-03-signed-bundle-verifier-walk-drill.md) — Walk the ten-step chapter `06` auditor's procedure against a pinned assurance-bundle manifest excerpt and find six planted defects (missing second-line signature, SLSA subject divergence, stale MLSec attestation, self-signed MLSec clause, walker decision inconsistent with evidence, incomplete RACI). Drills the mechanical-verification discipline. ~40 minutes.
