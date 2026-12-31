@@ -1,3 +1,5 @@
-# Cross-Jurisdictional Evaluation-Obligation Mapping quizzes
+# Quizzes for mod-106-cross-jurisdictional-obligation-mapping (Cross-Jurisdictional Evaluation-Obligation Mapping)
 
-Authored under the autonomous fill-in loop.
+Knowledge checks that test understanding of the module's chapter material, not recall of wording. Each question cites the chapter it comes from in the answer key.
+
+- [`quiz-01-cross-jurisdictional-obligation-mapping.md`](quiz-01-cross-jurisdictional-obligation-mapping.md) — Twelve multiple-choice questions covering all eight chapters: the per-system cross-jurisdictional map and why the EU AI Act is the anchor (chapter `01`), article-to-deliverable translation with Annex IV eight-row expansion and Article 15(5) attack sub-rows (chapter `02`), NIST AI RMF crosswalk with the GenAI Profile distinct row block and AI 100-2 adversarial-ML taxonomy overlay (chapter `03`), ISO/IEC 42001 clause spine with 25059 / 24029-2 method references, Annex A SoA selectability, and the 6.1-vs-8-vs-9 trap (chapter `04`), US state and city overlay with NYC LL 144 independence and CFPB "specific and accurate" reason-code fidelity (chapter `05`), non-EU overlay with the pending-instrument honest-status rule and the three net-new row categories — consumer-facing, substantive content, registration (chapter `06`), AI Verify one-run-many-rows interoperability discipline and where it does not substitute (chapter `07`), and the row schema, status enum, canonical-JSON emission, signing, and L50 aggregate handoff (chapter `08`).
